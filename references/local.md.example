@@ -1,0 +1,26 @@
+# local.md — environment adaptations for the quadrant walk
+# Copy to references/local.md and fill in. The skill reads this before
+# stage 1; it overrides SKILL.md defaults wherever it speaks. Untracked.
+
+## Scan tooling
+# How should stage-1 / stage-4 sweeps run in YOUR environment?
+# e.g. "Use <code-graph MCP> on indexed repos; parallel read-only subagents
+# elsewhere; check index freshness before trusting the graph."
+
+## Question mechanics
+# How should stage-2 questions render?
+# e.g. "Use the harness's native structured-question tool, recommendation
+# marked; fall back to lettered markdown options."
+
+## Pack location
+# Where does stage 5 persist MAP.md + EXECUTE.md?
+# Default: .planning/unknowns/<slug>/ in the touched repo,
+# ~/.claude/unknowns/<slug>/ for non-repo tasks.
+
+## Model split
+# Who walks, who executes?
+# e.g. "Walk on the frontier model; EXECUTE.md must run cold on mid-tier."
+
+## House conventions
+# Anything else the walk must respect: repo rules, security constraints,
+# where secrets live, what may never be probed.
